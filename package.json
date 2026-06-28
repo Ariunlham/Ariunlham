@@ -1,0 +1,14 @@
+{
+  "name": "fashion-stylist",
+  "version": "1.0.0",
+  "description": "AI-powered fashion recommendation website",
+  "main": "index.js",
+  "scripts": {
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && npm run dev",
+    "install:all": "npm install && cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["fashion", "ai", "recommendation", "styling"],
+  "author": "Ariunlham",
+  "license": "MIT"
+}
